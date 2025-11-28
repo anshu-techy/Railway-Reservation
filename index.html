@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Railway Reservation System</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <form>
+    <h1>Railway Reservation</h1>
+
+    <label>Passenger Name:</label>
+    <input type="text" placeholder="Enter name" required>
+
+    <label>Train:</label>
+    <select required>
+      <option value="">-- Select Train --</option>
+      <option>Rajdhani Express</option>
+      <option>Shatabdi Express</option>
+      <option>Duronto Express</option>
+    </select>
+
+    <label>From:</label>
+    <input type="text" placeholder="Source station" required>
+
+    <label>To:</label>
+    <input type="text" placeholder="Destination station" required>
+
+    <label>Date of Journey:</label>
+    <input type="date" required>
+
+    <button type="submit">Book Ticket</button>
+  </form>
+
+  <script src="script.js"></script>
+</body>
+</html>
